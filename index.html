@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Accessible personal portfolio built with semantic HTML5, WCAG-friendly structure, and SEO best practices.">
+  <meta name="keywords" content="portfolio, web developer, HTML5, accessibility, frontend developer">
+  <meta name="author" content="Aakash">
+  <meta name="theme-color" content="#2563eb">
+  <title>Aakash | Web Developer Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Aakash home">AK<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+        <span class="sr-only">Toggle navigation</span>☰
+      </button>
+      <nav id="primary-navigation" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode">☾</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Frontend Developer • Student</p>
+          <h1 id="hero-title">Hi, I'm <span>Aakash</span>. I build accessible web experiences.</h1>
+          <p class="lead">An advanced CSS3 portfolio demonstrating Grid, Flexbox, responsive architecture, CSS variables, accessibility and theme switching.</p>
+          <div class="button-row">
+            <a class="button primary" href="projects.html">View my work</a>
+            <a class="button secondary" href="contact.html">Contact me</a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Portfolio highlights">
+          <div class="avatar" aria-hidden="true">AK</div>
+          <h2>What I focus on</h2>
+          <ul>
+            <li>Semantic HTML5</li>
+            <li>Accessible UI</li>
+            <li>Responsive CSS</li>
+            <li>Clean JavaScript</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="skills-title">
+      <div class="container">
+        <p class="eyebrow">Skills</p>
+        <h2 id="skills-title">Built for people and search engines</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Semantic Structure</h3>
+            <p>Uses header, nav, main, section, article, aside and footer elements to create meaningful document structure.</p>
+          </article>
+          <article class="card">
+            <h3>Accessibility</h3>
+            <p>Keyboard-friendly controls, visible focus states, skip navigation, labels and screen-reader-friendly attributes.</p>
+          </article>
+          <article class="card">
+            <h3>SEO Ready</h3>
+            <p>Descriptive titles, metadata, headings, meaningful links and clean HTML help search engines understand the site.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Aakash. All rights reserved.</p>
+      <nav aria-label="Footer navigation">
+        <a href="contact.html">Contact</a>
+        <a href="projects.html">Projects</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

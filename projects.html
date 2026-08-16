@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projects by Aakash, including accessible and responsive web development work.">
+  <title>Projects | Aakash Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Aakash home">AK<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation"><span class="sr-only">Toggle navigation</span>☰</button>
+      <nav id="primary-navigation" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode">☾</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Selected work</p>
+        <h1>Projects I've built.</h1>
+        <p class="lead">A small collection of projects that show my approach to structure, usability and frontend development.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-number" aria-hidden="true">01</div>
+            <h2>BuildEasy</h2>
+            <p>A construction platform concept connecting clients with contractors and workers through a simple, trust-focused interface.</p>
+            <ul class="tag-list" aria-label="Technologies used"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          </article>
+          <article class="project-card">
+            <div class="project-number" aria-hidden="true">02</div>
+            <h2>Accessible Portfolio</h2>
+            <p>A multi-page portfolio created with semantic HTML5, accessible navigation, keyboard support and SEO-friendly metadata.</p>
+            <ul class="tag-list" aria-label="Technologies used"><li>HTML5</li><li>CSS</li><li>Accessibility</li></ul>
+          </article>
+          <article class="project-card">
+            <div class="project-number" aria-hidden="true">03</div>
+            <h2>Student Dashboard</h2>
+            <p>A responsive dashboard concept for organizing subjects, assignments and personal learning progress.</p>
+            <ul class="tag-list" aria-label="Technologies used"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Aakash. All rights reserved.</p>
+      <nav aria-label="Footer navigation"><a href="contact.html">Contact</a><a href="about.html">About</a></nav>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
